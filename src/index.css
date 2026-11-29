@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-arabic {
+    font-family: 'Amiri', 'Noto Sans Arabic', serif;
+  }
+  .font-naskh {
+    font-family: 'Noto Sans Arabic', 'Rubik', sans-serif;
+  }
+}
+
+/* Custom smooth canvas touch handling */
+.drawing-touch-none {
+  touch-action: none;
+}
+
+/* Strict Mobile RTL & Viewport Bounds: Prevents right-side cropping and left empty whitespace */
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  width: 100% !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-text-size-adjust: 100%;
+}
+
+#root {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  width: 100% !important;
+  min-height: 100vh;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}

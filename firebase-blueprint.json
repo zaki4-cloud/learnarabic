@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "CurriculumConfig": {
+      "title": "CurriculumConfig",
+      "description": "Global curriculum data containing learning units, letters, words, and associated Google Forms links",
+      "type": "object",
+      "properties": {
+        "unitsJson": {
+          "type": "string",
+          "description": "Serialized JSON string of the LearningUnit array"
+        },
+        "versionTimestamp": {
+          "type": "number",
+          "description": "Timestamp in milliseconds indicating the last update time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO timestamp string of when the update occurred"
+        },
+        "updatedBy": {
+          "type": "string",
+          "description": "Identifier of the editor"
+        }
+      },
+      "required": ["unitsJson", "versionTimestamp", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/curriculum/{docId}": {
+      "schema": "CurriculumConfig",
+      "description": "Global curriculum configurations accessible for reading by students and written by teachers"
+    }
+  }
+}
