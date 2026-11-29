@@ -7,8 +7,8 @@
     "description": "האותיות ا, د, ذ, ر, ز, ו נקראות \"אותיות דוד ארז\" (חורוף אל-אינפיסאל). כלל הזהב שלהן: הן מתחברות לאות שלפניהן (מימין), אך לעולם אינן מתחברות לאות שבאה אחריהן (משמאל)! לכן יש להן רק שתי צורות כתיבה בפועל (בודדת וסופית).",
     "category": "letters",
     "badgeColor": "indigo",
-    "googleFormUrl": "https://forms.gle/yey9WLSpnRCGf3AC9",
-    "googleFormTitle": "משימת סיכום וחזרה 1: יחידה 1: אותיות \"דוד ארז\"",
+    "googleFormUrl": "",
+    "googleFormTitle": "משימת סיכום וחזרה: אותיות דוד ארז",
     "letters": [
       {
         "id": "alif",
@@ -117,13 +117,6 @@
         "memoryTip": "נראית כמו הספרה 9 או פסיק שמן שיושב על הקו וגולש למטה.",
         "exampleWord": "وَرْد",
         "exampleTranslation": "וַרְד (ורדים)"
-      }
-    ],
-    "googleForms": [
-      {
-        "id": "form-1791803669963-tfjym",
-        "title": "משימת סיכום וחזרה 1: יחידה 1: אותיות \"דוד ארז\"",
-        "url": "https://forms.gle/yey9WLSpnRCGf3AC9"
       }
     ]
   },
